@@ -1,0 +1,514 @@
+body{}
+.main_websits{
+    background: #12141D;
+    width: 100%;
+    padding: 20px 0px 20px 0px ;
+}
+.maenu_list{
+    color: #fff;
+    font-weight: bold;
+}
+.border_line{
+     border-width: 0.1px;
+  border-style: solid;
+  border-color: rgb(255, 255, 255);
+  margin: 20px 0px 20px 0px;
+}
+.crradf{
+    flex: inline flex;
+}
+.header_nutton{
+     margin: 20px 0px 0px 126px;
+}
+.sioo{
+     padding: 10px 20px 10px 20px;
+    border-radius: 45px;
+    border: 1px solid #fff;
+    background: none;
+    color: #fff;
+    
+}
+.header_nutton button{
+    padding: 10px 20px 10px 20px;
+    border-radius: 45px;
+    border: none;
+    background: #5C7FFF;
+    color: #fff;
+}
+.hader_list{
+    margin: 20px 0px 0px 0px;
+}
+
+
+.hero_titel{    
+  width: 537px;
+    text-align: center;
+    color: #fff;
+    margin: 100px 0px 100px 298px;
+}
+.hero_titel h1{
+    font-size: 52px;
+}
+.hero_titel p{}
+.hero_titel button{
+    padding: 10px 20px 10px 20px;
+    border-radius: 45px;
+    border: none;
+    background: #5C7FFF;
+    color: #fff;
+     margin-left: 16px;
+}
+samp{
+    font-weight: bold;
+    margin-left: 4px;
+    background-image: linear-gradient(156deg,rgba(242, 63, 63, 1) 0%, rgba(209, 193, 123, 1) 48%, rgba(201, 110, 44, 1) 100%);
+    background-clip: text;
+    color: transparent;
+}
+.Trusted_by_title{ 
+        text-align: center;
+    margin: 64px 0px 64px 0px;
+}
+.Trusted_by_title h3{
+    color: #fff;
+}
+.Trusted_by_img{
+    margin: 70px 0px 90px 0px;
+}
+.Results_section{
+   
+    width: 470px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 20px;
+}
+.Results_section h3{}
+.Results_section h4{
+    font-size: 19px;
+    color: #7a7777;
+}
+.pain{
+    width: 440px;
+    background: #deedf1;
+    padding: 10px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+.pintwo{
+    width: 440px;
+    background: #deedf1;
+    padding: 10px;
+    border-radius: 15px;
+}
+.righte_side_titels{
+    color: #fff;
+    margin: 63px 0px 0px 73px;
+    width: 457px;
+}
+.righte_side_titels h1{}
+.righte_side_titels p{}
+.righte_side_titels button{
+     padding: 10px 20px 10px 20px;
+    border-radius: 45px;
+    border: none;
+    background: #5C7FFF;
+    color: #fff;
+}
+.Write_what{
+  margin: 102px 0px 100px 0px;
+}
+.laft_side_contenet{
+    color: #fff;
+    margin: 63px 0px 0px 0px;
+    width: 457px;
+}
+.laft_side_contenet h1{}
+.laft_side_contenet p{}
+.laft_side_contenet button{
+      padding: 10px 20px 10px 20px;
+    border-radius: 45px;
+    border: none;
+    background: #5C7FFF;
+    color: #fff;
+}
+.ful_div_cover{
+    width: 600px;
+    background: #fff;
+    padding: 20px;
+    display: flex;
+    border-radius: 20px;
+    height: 500px;
+}
+.right_side_section{}
+.right_side_section ul{}
+.right_side_section ul li{}
+.laft_side_section{}
+.cqrd_section{
+    margin: 40px 0px 60px 0px;
+}
+.writing_tools{
+    text-align: center;
+    color: #fff;
+        margin: 40px 0px 64px 0px;
+}
+.card_tes{
+    display: flex;
+}
+.icon_img{}
+.last_tex{
+ text-align: center;
+    color: #fff;
+    margin: 65px 0px 0px 0px;;
+}
+.bolg_section{
+     width: 350px;
+    padding: 15px 15px;
+    background: transparent;
+    border-radius: 15px;
+    border: 0.1px solid #fff;
+    margin-bottom: 23px;
+}
+    
+.bolg_section h5{
+    color: #fff;
+    font-size: 18px;
+}
+    
+.bolg_section:hover{
+     width: 350px;
+    padding: 15px 15px;
+    background: #5C7FFF;
+    border-radius: 15px;
+    border: none;
+}
+.top_title{
+    color: #fff;
+}
+.ksdfjugo{
+    background: transparent;
+}
+.laifgewry{
+    height: 500px;
+    margin: 0px 0px 0px 20px;
+    background: #282A37;
+    padding: 24px;
+    border-radius: 20px;
+    
+}
+    
+
+.top_title{
+    padding: 20px 0px;
+    border-bottom: 0.1px solid #fff;
+}
+.top_title h3{
+    font-size: 20px;
+}
+.icon_img{
+    display: inline-flex;
+        padding: 7px;
+}
+.icon_img img{
+        border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    margin: 0px 0px 0px 0px;
+
+}
+.icon_tuter{}
+.icon_tuter img{
+       
+    width: 30px;
+    height: 30px;
+}
+.text_of_title_card{
+        margin: 0px 12px -24px 12px;
+}
+.text_of_title_card h4{
+    font-size: 20px;
+    margin: 0px 0px 0px 0px;
+}
+.text_of_title_card p{}
+.last_text{
+        margin: -12px 12px 9px 12px;
+}
+.mariju_top{
+        margin: 24px 0px; 
+}
+.price_card{
+   height: 450px;
+    margin: 36px 0px 100px 0px;
+    background: #282A37;
+    color: #FFF;
+    border-radius: 20px;
+    padding: 6px;
+}
+.price_button{
+        padding: 10px 30px 10px 30px;
+    border-radius: 45px;
+    border: none;
+    background: #5C7FFF;
+    color: #fff;
+    margin: 36px 0px 0px 90px;
+}
+
+.last_cardd{
+    text-align: center;
+    background: #2B59FF;
+    color: #fff;
+    padding: 16px 0px 16px 0px;
+        border-radius: 24px;
+    
+}
+.price_butto{
+      padding: 10px 50px 10px 50px;
+    border-radius: 45px;
+    border: none;
+    background: #FFF;
+    color: #000000;
+    margin: 31px 0px 0px 0px;
+}
+.ggggg{
+    margin: 64px 0px 21px 0px;
+}
+.footer_list{}
+.footer_list ul{}
+.footer_list ul li{
+        list-style-type: none;
+        color: #fff;
+        margin-bottom: 10px;
+}
+
+
+
+
+
+@media only screen and (min-width:320px) and (max-width:425px){
+
+    body{}
+.main_websits{
+    background: #12141D;
+    width: 100%;
+    padding: 20px 0px 20px 0px ;
+}
+.gdfgjsd img{
+    margin: 0px 0px 0px 94px;
+}
+.maenu_list{
+   display: none;
+}
+.border_line{
+   margin: 50px 0px 0px 0px;
+}
+.crradf{
+    
+}
+.header_nutton{
+   display: none;
+}
+.sioo{
+    display: none;
+    
+}
+.header_nutton button{
+    
+}
+.hader_list{
+    
+}
+
+
+.hero_titel{    
+  width: 297px;
+        text-align: center;
+        color: #fff;
+        margin: 0px 0px 0px 0px;
+}
+.hero_titel h1{
+    font-size: 32px;
+}
+.hero_titel p{
+    font-size: 11px;
+}
+.hero_titel button{
+   margin: 13px 0px 0px 0px;
+}
+samp{
+    
+}
+.Trusted_by_title{ 
+      
+}
+.Trusted_by_title h3{
+    
+}
+.Trusted_by_img{
+    
+}
+.Results_section{
+   width: 298px;
+        background: #fff;
+        padding: 15px;
+        border-radius: 20px;
+   
+}
+.Results_section h3{}
+.Results_section h4{
+    
+}
+.pain{
+    width: 267px;
+        background: #deedf1;
+        padding: 10px;
+        border-radius: 15px;
+        margin-bottom: 10px;
+}
+.pintwo{
+    width: 267px;
+        background: #deedf1;
+        padding: 10px;
+        border-radius: 15px;
+        margin-bottom: 10px;
+}
+.righte_side_titels{
+  color: #fff;
+        margin: 63px 0px 0px 0px;
+        width: 297px;
+        text-align: center;
+}
+.righte_side_titels h1{}
+.righte_side_titels p{}
+.righte_side_titels button{
+    
+}
+.Write_what{
+  
+}
+.laft_side_contenet{
+            color: #fff;
+        margin: 0px 0px 22px 0px;
+        width: 297px;
+        text-align: center;
+}
+.laft_side_contenet h1{}
+.laft_side_contenet p{}
+.laft_side_contenet button{
+    
+}
+.ful_div_cover{
+    display: none;
+}
+.right_side_section{}
+.right_side_section ul{}
+.right_side_section ul li{}
+.laft_side_section{}
+.cqrd_section{
+    
+}
+.writing_tools{
+    
+}
+.card_tes{
+    margin: 0px 0px 10px 0px;
+}
+.icon_img{}
+.last_tex{
+ 
+}
+.bolg_section{
+   width: 297px;
+        padding: 15px 15px;
+        background: transparent;
+        border-radius: 15px;
+        border: 0.1px solid #fff;
+        margin-bottom: 15px;
+}
+    
+.bolg_section h5{
+   
+}
+    
+.bolg_section:hover{
+   
+}
+.top_title{
+   
+}
+.ksdfjugo{
+  
+}
+.laifgewry{
+           height: 695px;
+        margin: 0px 0px 0px 0px;
+        background: #282A37;
+        padding: 24px;
+        border-radius: 20px;
+}
+    
+
+.top_title{
+    
+}
+.top_title h3{
+    
+}
+.icon_img{
+    
+}
+.icon_img img{
+     
+
+}
+.icon_tuter{}
+.icon_tuter img{
+       
+    
+}
+.text_of_title_card{
+        
+}
+.text_of_title_card h4{
+ 
+}
+.text_of_title_card p{}
+.last_text{
+       
+}
+.mariju_top{
+       
+}
+.price_card{
+           height: 450px;
+        margin: 21px 0px 8px 0px;
+        background: #282A37;
+        color: #FFF;
+        border-radius: 20px;
+        padding: 6px;
+    
+}
+.price_button{
+         margin: 36px 0px 0px 55px;
+}
+
+.last_cardd{
+      margin-top: 46px;
+    
+}
+.price_butto{
+      padding: 10px 50px 10px 50px;
+    border-radius: 45px;
+    border: none;
+    background: #FFF;
+    color: #000000;
+    margin: 31px 0px 0px 0px;
+}
+.ggggg{
+        margin: 48px 0px 21px -36px;
+    text-align: center;
+}
+.footer_list{}
+.footer_list ul{}
+.footer_list ul li{
+        
+}
+}
